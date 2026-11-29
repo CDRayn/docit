@@ -57,7 +57,7 @@ class TestFilePathValidator(unittest.TestCase):
     @patch('magic.from_file')
     @patch('os.path.exists')
     @patch('os.path.getsize')
-    def test_invalid_file_type(self, mock_magic_from_file, mock_path_exists, mock_path_getsize):
+    def test_invalid_file_type(self, mock_path_getsize, mock_path_exists, mock_magic_from_file):
         """
         This test case checks the logic used to determine if the file is not a valid ASCII text encode files
         """
